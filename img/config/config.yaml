@@ -1,0 +1,26 @@
+cookie:
+  expiry_days: 1
+  key:cookies
+  name: mas_cookies
+credentials:
+  usernames:
+    admin:
+      email: admin@gmail.com
+      failed_login_attempts: 3 # Will be managed automatically
+      first_name: Edgar
+      last_name: Rodriguez
+      logged_in: False # Will be managed automatically
+      password: nimda # Will be hashed automatically
+      roles: # Optional
+      - admin
+      - editor
+      - viewer
+    chalan:
+      email: chalan@gmail.com
+      failed_login_attempts: 5 # Will be managed automatically
+      first_name: Santiago
+      last_name: Rodriguez
+      logged_in: False # Will be managed automatically
+      password: inservible # Will be hashed automatically
+      roles: # Optional
+      - viewer
